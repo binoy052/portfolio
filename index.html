@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Binoy Hembram | Full Stack Web Developer</title>
+  <meta name="description" content="Binoy Hembram – Full Stack Web Developer specializing in React.js, Node.js, Express.js, and MongoDB. Building scalable, user-friendly web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ CANVAS BACKGROUND ============ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>BH<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#coding" class="nav-link">Coding</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-greeting">👋 Hello, I'm</div>
+      <h1 class="hero-name">Binoy Hembram</h1>
+      <div class="hero-title">
+        <span class="title-prefix">I build</span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">Full Stack Web Developer crafting scalable, user-friendly web applications with React.js, Node.js, and MongoDB.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="hero-projects-btn">View My Work</a>
+        <a href="#contact" class="btn btn-ghost" id="hero-contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num counter" data-target="500">0</span><span>+</span>
+          <span class="stat-label">DSA Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num counter" data-target="3">0</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num counter" data-target="3">0</span><span>+</span>
+          <span class="stat-label">Years Coding</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card" id="hero-code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">binoy.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Binoy Hembram"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Full Stack Developer"</span>,
+  <span class="c-key">stack</span>: [
+    <span class="c-str">"React.js"</span>, <span class="c-str">"Node.js"</span>,
+    <span class="c-str">"Express.js"</span>, <span class="c-str">"MongoDB"</span>
+  ],
+  <span class="c-key">passion</span>: <span class="c-str">"Clean Code &amp; UX"</span>,
+  <span class="c-key">available</span>: <span class="c-bool">true</span>,
+  <span class="c-key">hire</span>: <span class="c-fn">() =&gt;</span> <span class="c-str">"Let's build!"</span>
+};</code></pre>
+      </div>
+      <div class="floating-badge badge-1">⚛️ React</div>
+      <div class="floating-badge badge-2">🟢 Node.js</div>
+      <div class="floating-badge badge-3">🍃 MongoDB</div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar reveal">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-emoji">👨‍💻</span>
+            </div>
+          </div>
+          <div class="avatar-status">
+            <span class="status-dot"></span> Open to Work
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Results-driven Full Stack Web Developer</strong> based in Kolkata, India, with hands-on experience building scalable, user-friendly web applications. I graduated with a <strong>B.E. in Information Technology</strong> from Jadavpur University (CGPA: 7.68).
+          </p>
+          <p>
+            My core expertise lies in the <strong>MERN stack</strong> — I love building everything from pixel-perfect UIs to robust backend APIs. I'm passionate about writing clean, maintainable code and delivering seamless user experiences.
+          </p>
+          <p>
+            Beyond web development, I've solved <strong>500+ DSA problems</strong> across platforms like LeetCode, GeeksforGeeks, and InterviewBit — a testament to my commitment to problem-solving and continuous learning.
+          </p>
+          <div class="about-links">
+            <a href="mailto:hembrambinoy5@gmail.com" class="about-link" id="about-email-link">
+              <span>📧</span> hembrambinoy5@gmail.com
+            </a>
+            <a href="tel:+917001550426" class="about-link" id="about-phone-link">
+              <span>📱</span> +91 7001550426
+            </a>
+            <a href="https://www.linkedin.com/in/binoy-hembram-93b5b6254" target="_blank" class="about-link" id="about-linkedin-link">
+              <span>💼</span> LinkedIn
+            </a>
+            <a href="https://github.com/binoy052" target="_blank" class="about-link" id="about-github-link">
+              <span>🐙</span> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">React.js</span>
+            <span class="skill-tag primary">JavaScript ES6+</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">Redux</span>
+            <span class="skill-tag">React Hooks</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">EJS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Node.js</span>
+            <span class="skill-tag primary">Express.js</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">Server-side Logic</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">MongoDB</span>
+            <span class="skill-tag primary">Google Firebase</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Other</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Git</span>
+            <span class="skill-tag primary">GitHub</span>
+            <span class="skill-tag">State Management</span>
+            <span class="skill-tag">Modular Design</span>
+            <span class="skill-tag">Component Architecture</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE SECTION ============ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full Stack Developer</h3>
+                <p class="timeline-company">Self-employed / Freelance Projects · Kolkata, India</p>
+              </div>
+              <span class="timeline-date">2023 – Present</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Designed and developed full-stack web applications using <strong>React.js, Node.js, Express.js,</strong> and <strong>MongoDB</strong>.</li>
+              <li>Built a food ordering web application with React.js, implementing cart management and a complete checkout/order placement flow.</li>
+              <li>Developed a React.js expense tracker integrated with <strong>Google Firebase</strong> for persistent data storage.</li>
+              <li>Designed a blogging platform with full <strong>CRUD functionality</strong>, focusing on clean UI and responsive user experience.</li>
+              <li>Created modular, reusable React components and managed application state using <strong>React Hooks</strong>.</li>
+              <li>Built RESTful backend APIs with Node.js and Express.js for data handling and server-side logic.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project-food-order">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon">🍔</div>
+            <div class="project-links">
+              <a href="https://github.com/binoy052" target="_blank" class="project-link" title="GitHub" id="food-github-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Food Order App</h3>
+          <p class="project-desc">A dynamic food ordering web application with shopping cart functionality, real-time total calculation, and a complete checkout flow.</p>
+          <ul class="project-highlights">
+            <li>Component-based React architecture</li>
+            <li>Add/remove items with real-time totals</li>
+            <li>Intuitive checkout & order placement flow</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">CSS</span>
+          </div>
+          <div class="project-year">2023</div>
+        </div>
+
+        <div class="project-card reveal" id="project-expense-tracker">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon">💰</div>
+            <div class="project-links">
+              <a href="https://github.com/binoy052" target="_blank" class="project-link" title="GitHub" id="expense-github-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Expense Tracker</h3>
+          <p class="project-desc">A monthly expense tracking app with cloud-based data persistence via Firebase, dynamic UI updates, and clear expense categorization.</p>
+          <ul class="project-highlights">
+            <li>Firebase cloud storage integration</li>
+            <li>Expense categorization & filtering</li>
+            <li>State management via React Hooks</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+          <div class="project-year">2023</div>
+        </div>
+
+        <div class="project-card reveal" id="project-blog-app">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <div class="project-icon">✍️</div>
+            <div class="project-links">
+              <a href="https://github.com/binoy052" target="_blank" class="project-link" title="GitHub" id="blog-github-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Blog App</h3>
+          <p class="project-desc">A full-featured blogging platform with CRUD operations, RESTful API endpoints, and a clean, responsive UI for cross-device usability.</p>
+          <ul class="project-highlights">
+            <li>Full CRUD operations (create, read, delete)</li>
+            <li>RESTful API with Express.js</li>
+            <li>Clean, responsive UI design</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Express.js</span>
+          </div>
+          <div class="project-year">2023</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CODING PROFILES SECTION ============ -->
+  <section id="coding" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Problem Solving</span>
+        <h2 class="section-title">Coding Profiles</h2>
+      </div>
+      <div class="coding-hero reveal">
+        <div class="dsa-counter-wrap">
+          <div class="dsa-number"><span class="counter" data-target="500">0</span>+</div>
+          <div class="dsa-label">DSA Problems Solved</div>
+          <div class="dsa-sub">Across multiple competitive platforms</div>
+        </div>
+      </div>
+      <div class="coding-grid">
+
+        <a href="https://geeksforgeeks.org/profile/binoyhembram496" target="_blank" class="coding-card reveal" id="gfg-card">
+          <div class="coding-card-inner">
+            <div class="coding-logo gfg-logo">GFG</div>
+            <div class="coding-info">
+              <h3>GeeksforGeeks</h3>
+              <p>binoyhembram496</p>
+            </div>
+            <span class="coding-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="https://leetcode.com/u/binoy052" target="_blank" class="coding-card reveal" id="leetcode-card">
+          <div class="coding-card-inner">
+            <div class="coding-logo lc-logo">LC</div>
+            <div class="coding-info">
+              <h3>LeetCode</h3>
+              <p>binoy052</p>
+            </div>
+            <span class="coding-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="https://interviewbit.com/profile/Gideon052" target="_blank" class="coding-card reveal" id="ib-card">
+          <div class="coding-card-inner">
+            <div class="coding-logo ib-logo">IB</div>
+            <div class="coding-info">
+              <h3>InterviewBit</h3>
+              <p>Gideon052</p>
+            </div>
+            <span class="coding-arrow">→</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION SECTION ============ -->
+  <section id="education" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-card reveal" id="edu-be">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-content">
+            <span class="edu-badge">B.E. — Information Technology</span>
+            <h3>Jadavpur University</h3>
+            <p class="edu-location">📍 Kolkata, India</p>
+            <p class="edu-date">2019 – 2023</p>
+            <div class="edu-grade">
+              <span class="grade-label">CGPA</span>
+              <span class="grade-value">7.68</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card reveal" id="edu-class12">
+          <div class="edu-icon">📚</div>
+          <div class="edu-content">
+            <span class="edu-badge">Class XII — Higher Secondary</span>
+            <h3>Jhargram KKI</h3>
+            <p class="edu-location">📍 Jhargram</p>
+            <p class="edu-date">2017 – 2019</p>
+            <div class="edu-grade">
+              <span class="grade-label">Percentage</span>
+              <span class="grade-value">87.4%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card reveal" id="edu-class10">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-content">
+            <span class="edu-badge">Class X — Secondary</span>
+            <h3>Jhargram KKI</h3>
+            <p class="edu-location">📍 Jhargram</p>
+            <p class="edu-date">2011 – 2017</p>
+            <div class="edu-grade">
+              <span class="grade-label">Percentage</span>
+              <span class="grade-value">89.85%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <p class="contact-desc">I'm currently open to new opportunities. Whether you have a project in mind, a question, or just want to say hello — my inbox is always open!</p>
+          <div class="contact-items">
+            <a href="mailto:hembrambinoy5@gmail.com" class="contact-item" id="contact-email">
+              <div class="contact-item-icon">📧</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-val">hembrambinoy5@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:+917001550426" class="contact-item" id="contact-phone">
+              <div class="contact-item-icon">📱</div>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <div class="contact-item-val">+91 7001550426</div>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-val">Kolkata, West Bengal, India</div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/binoy-hembram-93b5b6254" target="_blank" class="social-btn" id="contact-linkedin">LinkedIn</a>
+            <a href="https://github.com/binoy052" target="_blank" class="social-btn" id="contact-github">GitHub</a>
+            <a href="https://geeksforgeeks.org/profile/binoyhembram496" target="_blank" class="social-btn" id="contact-gfg">GFG</a>
+            <a href="https://leetcode.com/u/binoy052" target="_blank" class="social-btn" id="contact-lc">LeetCode</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">Send Message 🚀</button>
+          <p class="form-success" id="form-success">Thanks! I'll get back to you soon. 🎉</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>BH<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Designed & Built by <strong>Binoy Hembram</strong> · 2024</p>
+      <p class="footer-text">Kolkata, India · Full Stack Web Developer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
